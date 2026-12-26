@@ -2,7 +2,7 @@
 
 My personal portfolio built with React and Vite.
 
-[View the live website 🖥️](https://ln-harris.github.io/lindsey-harris-portfolio/)
+[View the live website 🖥️](https://ln-harris.github.io/portfolio/)
 
 ## Run locally
 
