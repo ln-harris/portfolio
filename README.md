@@ -1,23 +1,13 @@
-# Lindsey Harris — Portfolio
+# Lindsey Harris | Full-Stack Developer
 
-My personal portfolio built with React and Vite.
+My portfolio brings together my projects, technical skills, certifications, and résumé in a space-inspired design.
 
-[View the live website 🖥️](https://ln-harris.github.io/portfolio/)
+🚀 [View my live portfolio](https://ln-harris.github.io/portfolio/)
 
-## Run locally
+## Features
 
-1. Install Node.js 22.
-2. Unzip the project and open a terminal in the folder containing `package.json`.
-3. Run these commands and open the local URL shown in the terminal.
-
-   ```sh
-   npm ci
-   npm run dev
-   ```
-
-## Deploy
-
-- **GitHub Pages** — In the GitHub repository, go to **Settings → Pages** and select **GitHub Actions** as the source. Push to `main` or run **Deploy portfolio to GitHub Pages** from the **Actions** tab.
-- **Other static hosts** — Run `npm ci` and `npm run build`, then publish the contents of `dist/`.
-
-The contact form uses EmailJS and requires an internet connection to send messages.
+- 🌌 Drifting particles and softly glowing orbs create a moving backdrop.
+- 🖱️ A custom cursor leaves a trailing ring that expands over links, buttons, and cards.
+- ✨ Sections animate into view as you scroll.
+- 🖼️ Interactive galleries let you browse desktop and mobile project screenshots.
+- 📬 Visitors can email me directly through the site and see whether their message was sent.
