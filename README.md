@@ -1,6 +1,6 @@
 # Lindsey Harris | Full-Stack Developer
 
-My portfolio brings together my projects, technical skills, certifications, and résumé in a space-inspired design.
+My portfolio brings together my projects, technical skills, certifications, and bio in a space🪐 inspired design.
 
 🚀 [View my live portfolio](https://ln-harris.github.io/portfolio/)
 
