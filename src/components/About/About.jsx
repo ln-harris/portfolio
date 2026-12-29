@@ -12,43 +12,47 @@ export default function About() {
         <div className="about-me__content">
           <div className="about-me__text">
             <p className="intro-paragraph">
-              Hello, I'm <span className="highlight">Lindsey</span>. Problem-solving
-              and curiosity drive everything I do.
+              Hello, I'm <span className="highlight">Lindsey</span>.
+              Problem-solving and curiosity drive everything I do.
             </p>
 
             <p>
-              At the start of the pandemic in 2020, I graduated from CCSU with
-              a Bachelor of Science in Business Management. Instead of
-              waiting for opportunity, I built my own. I taught myself
-              technical analysis, learned to interpret complex data, and shared
-              my process on YouTube. After offering data analysis education and
-              growing a channel with{" "}
-              <span className="highlight">200% growth in three months</span>, I
-              was offered a performance-based contract through the{" "}
-              <span className="highlight">YouTube Partner Program</span>{" "}
-              and became the lead podcast host.
+              I graduated from Central Connecticut State University in 2020,
+              during the pandemic, with a Bachelor of Science in Business
+              Management. I taught myself futures trading and began developing
+              interactive trading dashboards and custom indicators. While
+              showcasing my skills through live broadcasts, my rapid audience
+              growth and viewership earned me a partnership through the{" "}
+              <span className="highlight">YouTube Partner Program</span>,
+              allowing me to operate my business remotely and full-time.
             </p>
 
             <p>
-              I'm continuing to grow my career in tech, bringing a mix of
-              analytical thinking, client experience, and hands-on software
-              development. I had always coded for fun, but eventually
-              realized the{" "}
-              <span className="highlight">daily problem-solving</span> I enjoy
-              as an analyst also drew me to software development. In both roles,
-              I enjoy finding solutions and{" "}
+              After growing a community of{" "}
+              <span className="highlight">75,000+ subscribers</span>, I wanted
+              to expand my technical knowledge and enrolled in{" "}
               <span className="highlight">
-                planning ahead to prevent future problems
+                TripleTen's Full-Stack Software Engineering Bootcamp
               </span>
-              .
+              . I completed over 1,800 hours of hands-on coding, projects, and
+              code reviews, developing skills in JavaScript, TypeScript, React,
+              Node.js, Express, MongoDB, and REST APIs.
             </p>
 
             <p>
-              I committed fully and completed{" "}
-              <span className="highlight">TripleTen's Full-Stack program</span>,
-              spending <span className="highlight">1,800+ hours</span> coding
-              and building real applications. I'm ready to contribute to a team,
-              continue learning, and solve real-world problems through software.
+              During my studies, I earned the opportunity to complete a{" "}
+              <span className="highlight">10-month apprenticeship</span> based
+              on my performance. I developed applications across Agile sprints,
+              worked with Git branches and pull requests, and incorporated
+              feedback from code reviewers before receiving approval to merge my
+              work.
+            </p>
+
+            <p>
+              I'm now looking to transition my development experience into a
+              full-time software engineering role. I'm excited to collaborate
+              with a team, continue growing as an engineer, and build meaningful
+              software that solves real-world problems.
             </p>
 
             <p className="closing-paragraph">
@@ -77,15 +81,19 @@ export default function About() {
               <pre>
                 <code>
                   <span className="code-keyword">const</span>{" "}
-                  <span className="code-var">journey</span> = {"{"}{"\n  "}
+                  <span className="code-var">journey</span> = {"{"}
+                  {"\n  "}
                   <span className="code-property">passion</span>:{" "}
-                  <span className="code-string">'problem-solving'</span>,{"\n  "}
+                  <span className="code-string">'problem-solving'</span>,
+                  {"\n  "}
                   <span className="code-property">commitment</span>:{" "}
                   <span className="code-string">'1,800+ hours'</span>,{"\n  "}
                   <span className="code-property">focus</span>:{" "}
-                  <span className="code-string">'clean, practical code'</span>,{"\n  "}
+                  <span className="code-string">'clean, practical code'</span>,
+                  {"\n  "}
                   <span className="code-function">buildFuture</span>:{" "}
-                  <span className="code-keyword">function</span>() {"{"}{"\n    "}
+                  <span className="code-keyword">function</span>() {"{"}
+                  {"\n    "}
                   <span className="code-keyword">return</span>{" "}
                   <span className="code-string">'one solution at a time'</span>;
                   {"\n  }\n"}
