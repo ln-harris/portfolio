@@ -319,10 +319,10 @@ export default function Projects() {
           <div className="project__content">
             <h3 className="project__title">WTWR</h3>
             <p className="project__description">
-              WTWR, short for "What to Wear," is a weather-based clothing app
-              that shows the current temperature for a user's location and
-              suggests clothing based on hot, warm, or cold conditions through a
-              clean React interface.
+              WTWR (What to Wear) is a full-stack app that recommends clothing
+              based on the current temperature at your location. Its React
+              frontend connects to a REST API built with Node.js, Express,
+              and MongoDB.
             </p>
             <div className="project__tech">
               <span className="tech-tag react">React</span>
