@@ -27,8 +27,8 @@ export default function About() {
             </p>
 
             <p>
-              After growing a community of{" "}
-              <span className="highlight">75,000 people</span>, I wanted to
+              After growing a community of over{" "}
+              <span className="highlight">70,000 people</span>, I wanted to
               expand my technical knowledge and enrolled in{" "}
               <span className="highlight">
                 TripleTen's Full-Stack Software Engineering Bootcamp

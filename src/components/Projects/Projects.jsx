@@ -9,6 +9,7 @@ import spots3 from "../../images/spots-previewmodal.png";
 import spots4 from "../../images/spots-demo_mobile_view.png";
 
 import news1 from "../../images/news-home-page.png";
+import newsSignUp from "../../images/news-sign-up.png";
 import news2 from "../../images/news-search-results.png";
 import news3 from "../../images/news-saved-news.png";
 import news4 from "../../images/news-mobile-home-page.png";
@@ -52,6 +53,11 @@ export default function Projects() {
                 className="project__image is-active"
                 src={news1}
                 alt="News Explorer home page"
+              />
+              <img
+                className="project__image"
+                src={newsSignUp}
+                alt="News Explorer sign-up form"
               />
               <img
                 className="project__image"
@@ -100,26 +106,32 @@ export default function Projects() {
               <button
                 className="project__carousel-dot"
                 type="button"
-                aria-label="Show project image 2"
+                aria-label="Show News Explorer sign-up form"
                 data-carousel-dot="1"
               ></button>
               <button
                 className="project__carousel-dot"
                 type="button"
-                aria-label="Show project image 3"
+                aria-label="Show News Explorer search results"
                 data-carousel-dot="2"
               ></button>
               <button
                 className="project__carousel-dot"
                 type="button"
-                aria-label="Show News Explorer mobile home page"
+                aria-label="Show News Explorer saved articles"
                 data-carousel-dot="3"
               ></button>
               <button
                 className="project__carousel-dot"
                 type="button"
-                aria-label="Show News Explorer mobile saved articles"
+                aria-label="Show News Explorer mobile home page"
                 data-carousel-dot="4"
+              ></button>
+              <button
+                className="project__carousel-dot"
+                type="button"
+                aria-label="Show News Explorer mobile saved articles"
+                data-carousel-dot="5"
               ></button>
             </div>
           </ProjectCarousel>
