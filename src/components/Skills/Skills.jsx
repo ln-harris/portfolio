@@ -67,6 +67,9 @@ export default function Skills() {
             <li>
               <span className="skill-dot"></span>API Development
             </li>
+            <li>
+              <span className="skill-dot"></span>Python (currently learning)
+            </li>
           </ul>
         </div>
 
