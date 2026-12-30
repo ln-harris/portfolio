@@ -47,7 +47,7 @@ export default function Hero() {
           </span>
           <span className="hero__tag">
             <i className="fas fa-check-circle"></i>
-            Client Project Experience
+            Client Experience
           </span>
           <span className="hero__tag">
             <i className="fa-solid fa-user-graduate"></i>
