@@ -248,7 +248,7 @@ export default function Projects() {
                 <i className="fas fa-rocket" aria-hidden="true"></i>
                 Try Demo
               </a>
-              <span className="tech-tag">In Development</span>
+              <span className="tech-tag">In Progress</span>
               <span className="project__client-badge">
                 <i className="fas fa-star" aria-hidden="true"></i>
                 Client Project
