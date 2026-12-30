@@ -213,9 +213,7 @@ export default function Projects() {
             <h3 className="project__title">Heavenly Hope Ministries</h3>
             <p className="project__description">
               I partnered with another software engineer to build a website for
-              Heavenly Hope Ministries as a client project. The website and
-              source code are temporarily unavailable while we fix the remaining
-              bugs and prepare the site for launch.
+              Heavenly Hope Ministries. I’m continuing to develop the site.
             </p>
             <div className="project__tech">
               <span className="tech-tag react">React</span>
@@ -226,9 +224,19 @@ export default function Projects() {
               <span className="tech-tag">React Router</span>
               <span className="tech-tag">Vite</span>
               <span className="tech-tag cloudflare">Cloudflare Pages</span>
+              <span className="tech-tag google-auth">Google Auth</span>
             </div>
             <div className="project__links project__links--client">
-              <span className="tech-tag">In progress</span>
+              <a
+                href="https://heavenlyhopeministries.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project__link"
+              >
+                <i className="fas fa-rocket" aria-hidden="true"></i>
+                Try Demo
+              </a>
+              <span className="tech-tag">In Development</span>
               <span className="project__client-badge">
                 <i className="fas fa-star" aria-hidden="true"></i>
                 Client Project

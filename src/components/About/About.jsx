@@ -13,7 +13,6 @@ export default function About() {
           <div className="about-me__text">
             <p className="intro-paragraph">
               Hello, I'm <span className="highlight">Lindsey</span>.
-              Problem-solving and curiosity drive everything I do.
             </p>
 
             <p>
@@ -29,8 +28,8 @@ export default function About() {
 
             <p>
               After growing a community of{" "}
-              <span className="highlight">75,000+ subscribers</span>, I wanted
-              to expand my technical knowledge and enrolled in{" "}
+              <span className="highlight">75,000 people</span>, I wanted to
+              expand my technical knowledge and enrolled in{" "}
               <span className="highlight">
                 TripleTen's Full-Stack Software Engineering Bootcamp
               </span>
